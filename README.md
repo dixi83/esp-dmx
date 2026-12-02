@@ -55,6 +55,13 @@ Same circuit, re‑laid out to fit a 33 mm wide case.
 |---|---|
 | ![v1.0 top](docs/images/esp-dmx-v1.0-top.png) | ![v1.0 bottom](docs/images/esp-dmx-v1.0-bottom.png) |
 
+## Enclosure
+
+| Version | Case |
+|---|---|
+| v1.0 | [AliExpress](https://s.click.aliexpress.com/e/_c3MhKzh7) |
+| v0.1 | [AliExpress](https://s.click.aliexpress.com/e/_c3XFEr01) |
+
 ## Connectors
 
 | Ref | Function |
