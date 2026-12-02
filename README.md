@@ -8,12 +8,13 @@ BOOT and RESET buttons and a serial programming header.
 
 Designed in KiCad 10. Hardware only — the firmware is not part of this repository.
 
-![ESP DMX v0.1](docs/images/esp-dmx-v0.1-top-iso.png)
+![ESP DMX v1.0](docs/images/esp-dmx-v1.0-top-iso.png)
 
 ## Versions
 
 | Version | Board | Folder | Production files | Release |
 |---|---|---|---|---|
+| **v1.0** | 33.0 × 86.9 mm, 2 layers, 1.6 mm | [`hardware/v1.0`](hardware/v1.0) | [`production/v1.0`](production/v1.0) | [v1.0](https://github.com/dixi83/esp-dmx/releases/tag/v1.0) |
 | v0.1 | 67.8 × 86.9 mm, 2 layers, 1.6 mm | [`hardware/v0.1`](hardware/v0.1) | [`production/v0.1`](production/v0.1) | [v0.1](https://github.com/dixi83/esp-dmx/releases/tag/v0.1) |
 
 ### v0.1 — the original wide board
@@ -32,6 +33,27 @@ source design was lost (originals in [`reference/easyeda-2023-11-14`](reference/
 | Top | Bottom |
 |---|---|
 | ![v0.1 top](docs/images/esp-dmx-v0.1-top.png) | ![v0.1 bottom](docs/images/esp-dmx-v0.1-bottom.png) |
+
+### v1.0 — 33 mm wide board
+
+Same circuit, re‑laid out to fit a 33 mm wide case.
+
+- Board 33.0 × 86.9 mm. RJ45 stays top‑centre.
+- ESP‑12F (ESP8266MOD) instead of the ESP‑07S, antenna at the board edge.
+- RGB status LED at the right edge, at mid‑height, in a component‑free
+  6 × 18 mm window, with two Ø2.5 mm mounting holes 5 mm above and below it.
+- No components between 13.9 and 14.5 mm from the top and bottom edges
+  (case ribs; the RJ45 is the deliberate exception).
+- 2‑pole XY128V‑A 5.08 mm screw terminal, placed on positions 5–6 of the
+  case's 6‑position 5.08 mm grid, pin row 37.75 mm below the board centre.
+- Added: SS34 reverse‑polarity diode on the supply input, SM712 TVS on DMX A/B,
+  100 nF decoupling at the ESP, 10 µF 50 V input capacitor.
+- 6 × 6 mm through‑hole tact switches for BOOT and RESET.
+- Silkscreen "ESP > DMX"; "(C) Martijn Diks - https://3dixy.nl" on the back.
+
+| Top | Bottom |
+|---|---|
+| ![v1.0 top](docs/images/esp-dmx-v1.0-top.png) | ![v1.0 bottom](docs/images/esp-dmx-v1.0-bottom.png) |
 
 ## Connectors
 
@@ -65,7 +87,7 @@ Each `production/<version>` folder (also attached to the GitHub release as one z
 - **Check every part's rotation and pin 1 in JLCPCB's placement preview** —
   the CPL is KiCad's export and is not corrected for JLCPCB's package models.
   Pay attention to U1 (SOP‑8), U3 (LM7805 TO‑263), U4 (SOT‑223), the STATUS
-  LED.
+  LED, and on v1.0 D1 (SS34, cathode bar) and D2 (SM712, SOT‑23).
 - Hand‑soldered (not in BOM/CPL): RJ1, H1, H2, U2, BOOT, RESET and the ESP module (MK1).
   These carry an `Assembly = Hand-solder` field in the schematic and are
   excluded from the position files.
@@ -82,7 +104,9 @@ Each `production/<version>` folder (also attached to the GitHub release as one z
 
 ```
 hardware/v0.1/        KiCad project of the wide board (+ local footprint library)
+hardware/v1.0/        KiCad project of the 33 mm board (+ local footprint library)
 production/v0.1/      Manufacturing files v0.1
+production/v1.0/      Manufacturing files v1.0
 docs/images/          Renders
 reference/            Original EasyEDA Gerber / BOM / pick-and-place (2023-11-14)
 ```

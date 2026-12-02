@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "esp-dmx")(type "KiCad")(uri "${KIPRJMOD}/esp-dmx.pretty")(options "")(descr "Footprints reconstructed from the ESP DMX Gerbers"))
+)

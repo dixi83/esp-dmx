@@ -1,0 +1,245 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T19:13:12",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "esp-dmx.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "f2769e92-0d20-4bb5-8c95-22e46330ec9e"
+                },
+                {
+                    "description": "Rectangle of RJ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.63,
+                        "y": 115.9
+                    },
+                    "uuid": "eeeb7478-5462-4f93-821f-3543f995110c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Rectangle of R13 on F.Silkscreen",
+                    "pos": {
+                        "x": 120.215,
+                        "y": 157.404
+                    },
+                    "uuid": "1c3b8925-b730-4cb9-a41c-dfce30e8ed35"
+                },
+                {
+                    "description": "Rectangle of U4 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.895,
+                        "y": 154.114
+                    },
+                    "uuid": "c46a2462-8f91-48ec-a7ad-b398d693619e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 123.6,
+                        "y": 151.87
+                    },
+                    "uuid": "1de92b79-07f7-4712-b0ac-3f47d0db7adf"
+                },
+                {
+                    "description": "Segment of MK1 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.52,
+                        "y": 151.57
+                    },
+                    "uuid": "7da2295f-9677-4c44-8422-7b52d917b74c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 124.795,
+                        "y": 153.518999
+                    },
+                    "uuid": "a1b22102-2bbe-4cb8-8529-12f6abac064c"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 124.375,
+                        "y": 153.3
+                    },
+                    "uuid": "7691f942-30c7-4e64-ad3c-e830134a36af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of C4",
+                    "pos": {
+                        "x": 123.6,
+                        "y": 151.87
+                    },
+                    "uuid": "1de92b79-07f7-4712-b0ac-3f47d0db7adf"
+                },
+                {
+                    "description": "Pad 8 [+3V3] of MK1 on F.Cu",
+                    "pos": {
+                        "x": 122.9,
+                        "y": 151.05
+                    },
+                    "uuid": "726e5f71-b260-4d51-a164-1cd8f99d95f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of RESET",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 124.305
+                    },
+                    "uuid": "c2622398-e9a1-4a91-b7c8-effba5294749"
+                },
+                {
+                    "description": "PTH pad 2 [/ESP_RST] of RESET",
+                    "pos": {
+                        "x": 106.55,
+                        "y": 125.25
+                    },
+                    "uuid": "0ae97235-5c39-467a-833d-774c0524e5af"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of RJ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.63,
+                        "y": 115.9
+                    },
+                    "uuid": "eeeb7478-5462-4f93-821f-3543f995110c"
+                },
+                {
+                    "description": "PTH pad SH [GND] of RJ1",
+                    "pos": {
+                        "x": 124.629,
+                        "y": 108.933
+                    },
+                    "uuid": "be6897d1-4cc0-4253-8b55-bd28ee43e010"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle of RJ1 on F.Silkscreen",
+                    "pos": {
+                        "x": 124.63,
+                        "y": 115.9
+                    },
+                    "uuid": "eeeb7478-5462-4f93-821f-3543f995110c"
+                },
+                {
+                    "description": "PTH pad SH [GND] of RJ1",
+                    "pos": {
+                        "x": 108.369,
+                        "y": 108.933
+                    },
+                    "uuid": "12559bde-9ab3-4bbb-8d7a-a9e0d6a20326"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of RESET",
+                    "pos": {
+                        "x": 104.3,
+                        "y": 124.305
+                    },
+                    "uuid": "c2622398-e9a1-4a91-b7c8-effba5294749"
+                },
+                {
+                    "description": "PTH pad 1 [GND] of RESET",
+                    "pos": {
+                        "x": 102.05,
+                        "y": 125.25
+                    },
+                    "uuid": "3297db4c-ae19-4d7c-935d-9daa551a36a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

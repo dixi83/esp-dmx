@@ -1,0 +1,13 @@
+(version 1)
+# Spacing of the original EasyEDA board (reconstructed from its Gerbers): about 0.15 mm (6 mil)
+(rule "original_clearance"
+  (constraint clearance (min 0.15mm)))
+(rule "original_hole_clearance"
+  (constraint hole_clearance (min 0.15mm)))
+# Case ribs: no components 13.9-14.5 mm from the top and bottom edge (the RJ45 is allowed, as agreed)
+(rule "case_rib_top"
+  (condition "A.Type == 'Footprint' && A.Reference != 'RJ1' && A.intersectsArea('CASE_RIB_TOP')")
+  (constraint disallow footprint))
+(rule "case_rib_bottom"
+  (condition "A.Type == 'Footprint' && A.intersectsArea('CASE_RIB_BOTTOM')")
+  (constraint disallow footprint))
