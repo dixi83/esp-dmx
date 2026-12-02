@@ -1,0 +1,130 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T19:13:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "esp-dmx.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 167.7999,
+                        "y": 100.0
+                    },
+                    "uuid": "5e69b8a2-9a45-4f38-8ba8-367602fe213f"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 125.781,
+                        "y": 99.9048
+                    },
+                    "uuid": "03c1b5eb-4a46-4825-8959-3d7f4c848758"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 167.7999,
+                        "y": 100.0
+                    },
+                    "uuid": "5e69b8a2-9a45-4f38-8ba8-367602fe213f"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 142.037,
+                        "y": 99.9048
+                    },
+                    "uuid": "2b9b223f-2850-4ad7-8898-bc8a3ca658b4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 167.7999,
+                        "y": 100.0
+                    },
+                    "uuid": "5e69b8a2-9a45-4f38-8ba8-367602fe213f"
+                },
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 142.037,
+                        "y": 107.2708
+                    },
+                    "uuid": "2eb9a493-8beb-42ea-b3d0-89bb4bdb55a9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Polygon on F.Silkscreen",
+                    "pos": {
+                        "x": 158.6232,
+                        "y": 144.3955
+                    },
+                    "uuid": "f0d10f29-4079-42c7-a303-6ee0d76ffdc0"
+                },
+                {
+                    "description": "Pad 4 [GND] of STATUS on F.Cu",
+                    "pos": {
+                        "x": 158.523,
+                        "y": 144.2158
+                    },
+                    "uuid": "a3b23afe-f2c5-4339-b738-2acabbe66b05"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

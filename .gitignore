@@ -1,0 +1,24 @@
+# KiCad temporary and local files
+*.lck
+*.kicad_prl
+*-backups/
+.history/
+fp-info-cache
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+~*
+\#auto_saved_files#
+*-for-order.kicad_*
+
+# Unzipped production output (the zips are committed)
+production/*/gerbers/
+
+# Scratch
+work/
+vector-drafts/
+
+# Release packages (attached to GitHub releases)
+release/
