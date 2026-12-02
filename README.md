@@ -27,8 +27,8 @@ source design was lost (originals in [`reference/easyeda-2023-11-14`](reference/
   XY127V 5.0 mm screw terminal, SMD tact switches, MHPC3528 RGB LED.
 - **Fixed:** DMX polarity. The original routed B to RJ45 pin 1 and A to pin 2;
   the reconstruction follows E1.27‑2 (pin 1 = A, pin 2 = B).
-- The silkscreen artwork is the original, traced from the Gerbers, so it still
-  shows the old name and web address.
+- Silkscreen traced from the original Gerbers, with the branding updated to
+  "ESP > DMX" and "(C) Martijn Diks / https://3dixy.nl".
 
 | Top | Bottom |
 |---|---|
